@@ -1,0 +1,136 @@
+[ {
+  "id" : "e4ba806c-a921-4d0b-9ed2-21186e11ca56",
+  "source" : "frankfurter",
+  "timestamp" : "2026-11-20T11:34:49.2897087+03:00",
+  "data" : {
+    "amount" : 1.0,
+    "base" : "USD",
+    "date" : "2026-11-19",
+    "rates" : {
+      "AUD" : 1.49,
+      "BRL" : 5.892,
+      "CAD" : 1.43,
+      "CHF" : 0.84261,
+      "CNY" : 6.6667,
+      "CZK" : 22.223,
+      "DKK" : 6.7997,
+      "EUR" : 0.90975,
+      "GBP" : 0.76038,
+      "HKD" : 7.8456,
+      "HUF" : 336.09,
+      "IDR" : 18261.0,
+      "ILS" : 3.2887,
+      "INR" : 93.3,
+      "ISK" : 124.82,
+      "JPY" : 159.97,
+      "KRW" : 1328.45,
+      "MXN" : 18.9183,
+      "MYR" : 4.1125,
+      "NOK" : 9.6866,
+      "NZD" : 1.8095,
+      "PHP" : 63.695,
+      "PLN" : 4.0184,
+      "RON" : 4.8647,
+      "SEK" : 10.141,
+      "SGD" : 1.2897,
+      "THB" : 33.905,
+      "TRY" : 50.468,
+      "ZAR" : 17.2806
+    }
+  }
+}, {
+  "id" : "a4cc42f6-1bca-46c2-868d-785af54ceff0",
+  "source" : "newsapi",
+  "timestamp" : "2026-11-20T11:34:49.8813355+03:00",
+  "data" : {
+    "status" : "ok",
+    "totalResults" : 54,
+    "articles" : [ {
+      "source" : {
+        "id" : null,
+        "name" : "Theautopian.com"
+      },
+      "author" : "Thomas Hundal",
+      "title" : "It Turns Out A New Mustang Wearing The Clothes Of An Old One Looks Deeply, Deeply Unsettling - The Autopian",
+      "description" : "The Vintage Modern Fastback is a new Mustang made to look like an old one, but the proportions and surfacing are a bit off.",
+      "url" : "https://www.theautopian.com/it-turns-out-a-new-mustang-wearing-the-clothes-of-an-old-one-looks-deeply-deeply-unsettling/",
+      "urlToImage" : "https://images-stag.jazelc.com/uploads/theautopian-m2en/20261118191121/vintage-modern-fastback_TS2.jpg",
+      "publishedAt" : "2026-11-19T04:18:17Z",
+      "content" : null
+    }, {
+      "source" : {
+        "id" : null,
+        "name" : "Push Square"
+      },
+      "author" : "Sammy Barker",
+      "title" : "New GTA 6 Players, Be Careful When Claiming Your GTA+ Pre-Order Bonus - Push Square",
+      "description" : "Heads up",
+      "url" : "https://www.pushsquare.com/news/2026/11/new-gta-6-players-be-careful-when-claiming-your-gtaplus-pre-order-bonus",
+      "urlToImage" : "https://images.pushsquare.com/aa41bf83ff550/1280x720.jpg",
+      "publishedAt" : "2026-11-19T01:00:00Z",
+      "content" : "Image: Push Square\r\nAll GTA 6 pre-orders come with a free month of GTA+, which nets you some in-game bonuses like a free vehicle, garage, and higher selling prices.\r\nBut before you excitedly claim yo… [+1131 chars]"
+    }, {
+      "source" : {
+        "id" : "associated-press",
+        "name" : "Associated Press"
+      },
+      "author" : "Tim Reynolds",
+      "title" : "The Vice City Heat: Miami’s NBA team goes all in on ‘Grand Theft Auto VI’ collaboration - AP News",
+      "description" : "The Miami Heat have teamed up with Rockstar Games to celebrate the launch of “Grand Theft Auto VI.” On Wednesday, the Heat will play the Milwaukee Bucks on a special Vice City-themed court, wearing unique uniforms. Vice City, the video game's fictional settin…",
+      "url" : "https://apnews.com/article/grand-theft-auto-heat-vice-city-a19fc5a3279c95be5b4f6a7d831be199",
+      "urlToImage" : "https://dims.apnews.com/dims4/default/8d6db84/2147483647/strip/true/crop/8192x6144+0+0/resize/1200x900!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F4d%2F41%2F93fd2b7e89e54e93c1e1d1971620%2Fad465467374644e1a3fe5ad9f472072c",
+      "publishedAt" : "2026-11-19T00:29:00Z",
+      "content" : "MIAMI (AP) Jennifer Alvarez was at work inside the building where the Miami Heat play when she scrolled her way into a video almost by accident.\r\nThe trailer for Grand Theft Auto VI loosely based in … [+5568 chars]"
+    }, {
+      "source" : {
+        "id" : null,
+        "name" : "Kotaku"
+      },
+      "author" : "Rebekah Valentine",
+      "title" : "World Of Warcraft: Forever Just Broke A 15-Year-Old Record - Kotaku",
+      "description" : "Everyone is doing it",
+      "url" : "https://kotaku.com/world-of-warcraft-forever-just-broke-15-year-old-record-2000758182",
+      "urlToImage" : "https://kotaku.com/app/uploads/2026/11/hillsbrad.jpg",
+      "publishedAt" : "2026-11-18T23:03:58Z",
+      "content" : "World of Warcraft: Forever just achieved a player high that WoW hasn’t seen in 15 years, according to WoW VP Holly Longdale.\r\nAnother fun statistic for you! #WoWForever has more people playing weekly… [+1773 chars]"
+    } ],
+    "code" : null,
+    "message" : null
+  }
+}, {
+  "id" : "a900da3b-8c8e-4ce7-ad75-71ca307ddbc4",
+  "source" : "coingecko",
+  "timestamp" : "2026-11-20T11:34:50.4305363+03:00",
+  "data" : {
+    "bitcoin" : {
+      "usd" : 61920.0,
+      "usd_market_cap" : null,
+      "usd_24h_vol" : null,
+      "usd_24h_change" : -2.691447758632022,
+      "eur" : 56412.0,
+      "eur_market_cap" : null,
+      "eur_24h_vol" : null,
+      "eur_24h_change" : -2.6098831977394594,
+      "rub" : 5075966.0,
+      "rub_market_cap" : null,
+      "rub_24h_vol" : null,
+      "rub_24h_change" : -2.9846578154554533,
+      "btc" : null
+    },
+    "ethereum" : {
+      "usd" : 1753.59,
+      "usd_market_cap" : null,
+      "usd_24h_vol" : null,
+      "usd_24h_change" : -2.7293421744909403,
+      "eur" : 1597.59,
+      "eur_market_cap" : null,
+      "eur_24h_vol" : null,
+      "eur_24h_change" : -2.6478093769050806,
+      "rub" : 143752.0,
+      "rub_market_cap" : null,
+      "rub_24h_vol" : null,
+      "rub_24h_change" : -3.0224380478888357,
+      "btc" : null
+    }
+  }
+} ]

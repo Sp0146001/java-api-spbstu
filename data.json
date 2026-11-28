@@ -1,0 +1,148 @@
+[ {
+  "id" : "6de00e44-a9d4-47ab-a6a3-517bd299a649",
+  "source" : "frankfurter",
+  "timestamp" : "2026-11-22T19:06:13.47974802+03:00",
+  "data" : {
+    "amount" : 1.0,
+    "base" : "USD",
+    "date" : "2026-11-20",
+    "rates" : {
+      "AUD" : 1.5002,
+      "BRL" : 5.938,
+      "CAD" : 1.4307,
+      "CHF" : 0.83922,
+      "CNY" : 6.6777,
+      "CZK" : 22.265,
+      "DKK" : 6.8013,
+      "EUR" : 0.90992,
+      "GBP" : 0.76192,
+      "HKD" : 7.8389,
+      "HUF" : 339.9,
+      "IDR" : 18263.0,
+      "ILS" : 3.3428,
+      "INR" : 92.68,
+      "ISK" : 124.84,
+      "JPY" : 158.64,
+      "KRW" : 1339.44,
+      "MXN" : 19.0673,
+      "MYR" : 4.1125,
+      "NOK" : 9.7525,
+      "NZD" : 1.8169,
+      "PHP" : 63.777,
+      "PLN" : 4.0567,
+      "RON" : 4.8674,
+      "SEK" : 10.2025,
+      "SGD" : 1.2884,
+      "THB" : 33.905,
+      "TRY" : 50.572,
+      "ZAR" : 17.4692
+    }
+  }
+}, {
+  "id" : "5f4db4b5-570c-445d-99c0-b4765a914402",
+  "source" : "newsapi",
+  "timestamp" : "2026-11-22T19:06:14.129868462+03:00",
+  "data" : {
+    "status" : "ok",
+    "totalResults" : 65,
+    "articles" : [ {
+      "source" : {
+        "id" : null,
+        "name" : "Yahoo Entertainment"
+      },
+      "author" : "Kim Lyons",
+      "title" : "‘GTA 6’ live updates: Record $3.8 billion launch, viral clips and the secrets players are finding in Leonida - Yahoo Tech",
+      "description" : "GTA 6 had a record $3.79 billion launch day. Players are now finding Easter eggs, celebrity cameos and hidden tributes across Leonida.",
+      "url" : "https://tech.yahoo.com/gaming/breaking-news/live/gta-6-live-updates-record-38-billion-launch-viral-clips-and-the-secrets-players-are-finding-in-leonida-163038757.html",
+      "urlToImage" : "https://s.yimg.com/lo/mysterio/api/cb465dbd9e555e26264ab0e0e7c850b4a8776245cf5ed282157575ccaefdaf4e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-11%2F05c81689-1b9a-4fe3-aa29-5bb098715078",
+      "publishedAt" : "2026-11-21T16:30:38Z",
+      "content" : "Grand Theft Auto VI is here at last, and gamers around the world can finally play after it launched Thursday. So far, the game, which takes up a whopping 212GB on your PlayStation 5 or Xbox, is recei… [+1074 chars]"
+    }, {
+      "source" : {
+        "id" : null,
+        "name" : "Push Square"
+      },
+      "author" : "Sammy Barker",
+      "title" : "GTA 6 PS5 Review Bombing Out of Control as Zelda Receives Revenge Ratings - Push Square",
+      "description" : "Counter-attack",
+      "url" : "https://www.pushsquare.com/news/2026/11/gta-6-ps5-review-bombing-out-of-control-as-zelda-receives-revenge-ratings",
+      "urlToImage" : "https://images.pushsquare.com/ed14528064898/1280x720.jpg",
+      "publishedAt" : "2026-11-21T15:30:00Z",
+      "content" : "I just want to make things clear and put things in context for people who havent played it yet, who might be confused and want to know what most of the negative ratings is really about, and whether c… [+3106 chars]"
+    }, {
+      "source" : {
+        "id" : null,
+        "name" : "Forbes"
+      },
+      "author" : "Forbes",
+      "title" : "The Fastest Way To Increase Focus Levels In ‘GTA 6’ - Forbes",
+      "description" : null,
+      "url" : "https://www.forbes.com/sites/paultassi/2026/11/21/the-fastest-way-to-increase-focus-levels-in-gta-6/",
+      "urlToImage" : null,
+      "publishedAt" : "2026-11-21T15:11:42Z",
+      "content" : null
+    }, {
+      "source" : {
+        "id" : null,
+        "name" : "Forbes"
+      },
+      "author" : "Forbes",
+      "title" : "How To Execute A Perfect ‘GTA 6’ Robbery For Maximum Money - Forbes",
+      "description" : null,
+      "url" : "https://www.forbes.com/sites/paultassi/2026/11/21/how-to-execute-a-perfect-gta-6-robbery-for-maximum-money/",
+      "urlToImage" : null,
+      "publishedAt" : "2026-11-21T13:55:09Z",
+      "content" : null
+    }, {
+      "source" : {
+        "id" : null,
+        "name" : "Slate Magazine"
+      },
+      "author" : "Jenée Desmond-Harris",
+      "title" : "My Mother-in-Law Only Wants to Talk About One Creepy Thing at Family Gatherings. I Can’t Take Another Minute. - Slate",
+      "description" : "I swear if she gets going at Thanksgiving, I’m out.",
+      "url" : "https://slate.com/advice/2026/11/dear-prudence-mil-creepy-conversation.html",
+      "urlToImage" : "https://compote.slate.com/images/7386b0d7-dd27-4290-a635-8ab5931f8464.jpeg?crop=1560%2C1040%2Cx0%2Cy0&width=1560",
+      "publishedAt" : "2026-11-21T13:00:00Z",
+      "content" : "Sign up for the Slatest to get the most insightful analysis, criticism, and advice out there, delivered to your inbox daily.\r\nDear Prudence is Slates advice column. Submit questions here.\r\nDear Prude… [+9179 chars]"
+    } ],
+    "code" : null,
+    "message" : null
+  }
+}, {
+  "id" : "18a2499e-65e3-478e-87c0-782536a722a9",
+  "source" : "coingecko",
+  "timestamp" : "2026-11-22T19:06:14.398333374+03:00",
+  "data" : {
+    "bitcoin" : {
+      "usd" : 60879.0,
+      "usd_market_cap" : null,
+      "usd_24h_vol" : null,
+      "usd_24h_change" : 1.8849425000687041,
+      "eur" : 55506.0,
+      "eur_market_cap" : null,
+      "eur_24h_vol" : null,
+      "eur_24h_change" : 1.8849425000687134,
+      "rub" : 4960265.0,
+      "rub_market_cap" : null,
+      "rub_24h_vol" : null,
+      "rub_24h_change" : 1.142386938807433,
+      "btc" : null
+    },
+    "ethereum" : {
+      "usd" : 1716.68,
+      "usd_market_cap" : null,
+      "usd_24h_vol" : null,
+      "usd_24h_change" : 2.3221580846755225,
+      "eur" : 1565.17,
+      "eur_market_cap" : null,
+      "eur_24h_vol" : null,
+      "eur_24h_change" : 2.322158084675518,
+      "rub" : 139870.0,
+      "rub_market_cap" : null,
+      "rub_24h_vol" : null,
+      "rub_24h_change" : 1.5764160185603056,
+      "btc" : null
+    }
+  }
+} ]

@@ -1,0 +1,148 @@
+[ {
+  "id" : "69ea9bd7-27da-4ed5-889b-5efd9104a1bd",
+  "source" : "frankfurter",
+  "timestamp" : "2026-11-20T13:05:43.5703922+03:00",
+  "data" : {
+    "amount" : 1.0,
+    "base" : "USD",
+    "date" : "2026-11-19",
+    "rates" : {
+      "AUD" : 1.49,
+      "BRL" : 5.892,
+      "CAD" : 1.43,
+      "CHF" : 0.84261,
+      "CNY" : 6.6667,
+      "CZK" : 22.223,
+      "DKK" : 6.7997,
+      "EUR" : 0.90975,
+      "GBP" : 0.76038,
+      "HKD" : 7.8456,
+      "HUF" : 336.09,
+      "IDR" : 18261.0,
+      "ILS" : 3.2887,
+      "INR" : 93.3,
+      "ISK" : 124.82,
+      "JPY" : 159.97,
+      "KRW" : 1328.45,
+      "MXN" : 18.9183,
+      "MYR" : 4.1125,
+      "NOK" : 9.6866,
+      "NZD" : 1.8095,
+      "PHP" : 63.695,
+      "PLN" : 4.0184,
+      "RON" : 4.8647,
+      "SEK" : 10.141,
+      "SGD" : 1.2897,
+      "THB" : 33.905,
+      "TRY" : 50.468,
+      "ZAR" : 17.2806
+    }
+  }
+}, {
+  "id" : "86dafdb2-1efa-4ce7-bed7-5dc1b61f7d62",
+  "source" : "newsapi",
+  "timestamp" : "2026-11-20T13:05:44.1083883+03:00",
+  "data" : {
+    "status" : "ok",
+    "totalResults" : 59,
+    "articles" : [ {
+      "source" : {
+        "id" : null,
+        "name" : "Eurogamer.net"
+      },
+      "author" : "Sherif Saed",
+      "title" : "It really seems like Xbox isn't allowed to say GTA 6 at all in any of its clearly GTA-referencing marketing - Eurogamer.net",
+      "description" : "Xbox is celebrating the launch of Grand Theft Auto 6 without directly referring to it.",
+      "url" : "https://www.eurogamer.net/xbox-cant-say-grand-theft-auto-6-marketing",
+      "urlToImage" : "https://assetsio.gnwcdn.com/Xbox-crocodile.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "publishedAt" : "2026-11-19T08:41:40Z",
+      "content" : "Like many major brands, Xbox is finding all sorts of ways to associate with the biggest game launch of the year: Grand Theft Auto 6. Unlike indie publisher Devolver Digital, however, Xbox has cleverl… [+2683 chars]"
+    }, {
+      "source" : {
+        "id" : "al-jazeera-english",
+        "name" : "Al Jazeera English"
+      },
+      "author" : "John Power",
+      "title" : "Grand Theft Auto VI launches to rave reviews after 13-year wait - Al Jazeera",
+      "description" : "Critics hail GTA 6 as a ‘masterpiece’, ‘spectacular’, and an ‘astonishing American epic’.",
+      "url" : "https://www.aljazeera.com/news/2026/11/19/grand-theft-auto-vi-launches-to-rave-reviews-after-13-year-wait",
+      "urlToImage" : "https://www.aljazeera.com/wp-content/uploads/2026/11/AP26322012517816-1795060878.jpg?resize=1920%2C1440",
+      "publishedAt" : "2026-11-19T06:14:04Z",
+      "content" : "Grand Theft Auto VI has launched to rave reviews, in one of the most hotly anticipated releases in gaming history.\r\nGamers got their hands on the latest instalment of the GTA franchise on Thursday, a… [+2130 chars]"
+    }, {
+      "source" : {
+        "id" : "mashable",
+        "name" : "Mashable"
+      },
+      "author" : "Chance Townsend",
+      "title" : "'GTA 6' on PC: What we know about the PC release - Mashable",
+      "description" : "'Grand Theft Auto VI' is the most-anticipated video game of all time.",
+      "url" : "https://mashable.com/entertainment/gta-6-pc-launch-date",
+      "urlToImage" : "https://helios-i.mashable.com/imagery/articles/02eaGJEEvgyCPLPEm5KnYyE/hero-image.fill.size_1200x675.v1794995375.jpg",
+      "publishedAt" : "2026-11-19T05:57:16Z",
+      "content" : null
+    }, {
+      "source" : {
+        "id" : null,
+        "name" : "Theautopian.com"
+      },
+      "author" : "Thomas Hundal",
+      "title" : "It Turns Out A New Mustang Wearing The Clothes Of An Old One Looks Deeply, Deeply Unsettling - The Autopian",
+      "description" : "The Vintage Modern Fastback is a new Mustang made to look like an old one, but the proportions and surfacing are a bit off.",
+      "url" : "https://www.theautopian.com/it-turns-out-a-new-mustang-wearing-the-clothes-of-an-old-one-looks-deeply-deeply-unsettling/",
+      "urlToImage" : "https://images-stag.jazelc.com/uploads/theautopian-m2en/20261118191121/vintage-modern-fastback_TS2.jpg",
+      "publishedAt" : "2026-11-19T04:18:17Z",
+      "content" : null
+    }, {
+      "source" : {
+        "id" : null,
+        "name" : "Droid Life"
+      },
+      "author" : "Kellen",
+      "title" : "I Might Switch to Google AI Ultra With This New YouTube Upgrade - Droid Life",
+      "description" : "Subscribing to one of Google One’s AI plans continues to be worth it (for now) as Google keeps adding new services and features to it. So far, price increases have not come along for the ride, but we wouldn’t hold our breath on that never happening. Today, Go…",
+      "url" : "https://www.droid-life.com/2026/11/18/i-might-upgrade-to-google-ai-ultra-with-this-new-youtube-upgrade/",
+      "urlToImage" : "https://www.droid-life.com/wp-content/uploads/2026/02/YouTube-Premium.jpg",
+      "publishedAt" : "2026-11-19T01:45:09Z",
+      "content" : "Subscribing to one of Google One’s AI plans continues to be worth it (for now) as Google keeps adding new services and features to it. So far, price increases have not come along for the ride, but we… [+1022 chars]"
+    } ],
+    "code" : null,
+    "message" : null
+  }
+}, {
+  "id" : "339385cc-ed71-4f47-8712-cede3488797c",
+  "source" : "coingecko",
+  "timestamp" : "2026-11-20T13:05:44.6485893+03:00",
+  "data" : {
+    "bitcoin" : {
+      "usd" : 61702.0,
+      "usd_market_cap" : null,
+      "usd_24h_vol" : null,
+      "usd_24h_change" : -3.30275123995786,
+      "eur" : 56239.0,
+      "eur_market_cap" : null,
+      "eur_24h_vol" : null,
+      "eur_24h_change" : -3.0925555465582693,
+      "rub" : 5072016.0,
+      "rub_market_cap" : null,
+      "rub_24h_vol" : null,
+      "rub_24h_change" : -2.9186318607850987,
+      "btc" : null
+    },
+    "ethereum" : {
+      "usd" : 1748.44,
+      "usd_market_cap" : null,
+      "usd_24h_vol" : null,
+      "usd_24h_change" : -3.2254910281359233,
+      "eur" : 1593.64,
+      "eur_market_cap" : null,
+      "eur_24h_vol" : null,
+      "eur_24h_change" : -3.015127390311811,
+      "rub" : 143725.0,
+      "rub_market_cap" : null,
+      "rub_24h_vol" : null,
+      "rub_24h_change" : -2.8410647411143892,
+      "btc" : null
+    }
+  }
+} ]

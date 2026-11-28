@@ -1,0 +1,78 @@
+12:03:04.083 [main] INFO  ru.spbstu.api.AbstractApiClient - [START] frankfurter params={from=USD}
+12:03:05.095 [main] INFO  ru.spbstu.api.AbstractApiClient - [END] frankfurter params={from=USD} OK
+12:03:05.155 [main] INFO  ru.spbstu.api.AbstractApiClient - [START] newsapi params={country=us, pageSize=5, page=1, category=technology, apiKey=ТВОЙ_КЛЮЧ}
+12:03:05.633 [main] ERROR ru.spbstu.api.AbstractApiClient - [END] newsapi params={country=us, pageSize=5, page=1, category=technology, apiKey=ТВОЙ_КЛЮЧ} ERROR: 401 
+12:03:05.633 [main] ERROR r.s.service.DataAggregatorService - Error: when parsing API in service (newsapi): Error: failed to fetch news data: Error: bad request in fetchRawJson: 401 
+12:03:05.633 [main] ERROR r.s.service.DataAggregatorService - Error: when fetching data from newsapi: Error: when parsing API in service (newsapi): Error: failed to fetch news data: Error: bad request in fetchRawJson: 401 
+12:03:05.641 [main] INFO  ru.spbstu.api.AbstractApiClient - [START] coingecko params={vs_currencies=usd,eur,rub, include_24hr_vol=false, ids=bitcoin,ethereum, include_market_cap=false, include_24hr_change=true}
+12:03:06.123 [main] INFO  ru.spbstu.api.AbstractApiClient - [END] coingecko params={vs_currencies=usd,eur,rub, include_24hr_vol=false, ids=bitcoin,ethereum, include_market_cap=false, include_24hr_change=true} OK
+12:03:06.177 [main] INFO  ru.spbstu.cli.CliApplication - Saved 2 records to new_data2.csv
+12:07:44.182 [main] INFO  ru.spbstu.api.AbstractApiClient - [START] coingecko params={vs_currencies=usd,eur,rub, include_24hr_vol=false, ids=bitcoin,ethereum, include_market_cap=false, include_24hr_change=true}
+12:07:45.005 [main] INFO  ru.spbstu.api.AbstractApiClient - [END] coingecko params={vs_currencies=usd,eur,rub, include_24hr_vol=false, ids=bitcoin,ethereum, include_market_cap=false, include_24hr_change=true} OK
+12:07:45.065 [main] INFO  ru.spbstu.api.AbstractApiClient - [START] coingecko params={vs_currencies=usd,eur,rub, include_24hr_vol=false, ids=bitcoin,ethereum, include_market_cap=false, include_24hr_change=true}
+12:07:45.281 [main] INFO  ru.spbstu.api.AbstractApiClient - [END] coingecko params={vs_currencies=usd,eur,rub, include_24hr_vol=false, ids=bitcoin,ethereum, include_market_cap=false, include_24hr_change=true} OK
+12:07:45.317 [main] INFO  ru.spbstu.cli.CliApplication - Saved 2 records to new_data2.csv
+12:08:10.565 [main] INFO  ru.spbstu.api.AbstractApiClient - [START] frankfurter params={from=USD}
+12:08:11.755 [main] INFO  ru.spbstu.api.AbstractApiClient - [END] frankfurter params={from=USD} OK
+12:08:11.824 [main] INFO  ru.spbstu.api.AbstractApiClient - [START] newsapi params={country=us, pageSize=5, page=1, category=technology, apiKey=ТВОЙ_КЛЮЧ}
+12:08:12.483 [main] ERROR ru.spbstu.api.AbstractApiClient - [END] newsapi params={country=us, pageSize=5, page=1, category=technology, apiKey=ТВОЙ_КЛЮЧ} ERROR: 401 
+12:08:12.484 [main] ERROR r.s.service.DataAggregatorService - Error: when parsing API in service (newsapi): Error: failed to fetch news data: Error: bad request in fetchRawJson: 401 
+12:08:12.484 [main] ERROR r.s.service.DataAggregatorService - Error: when fetching data from newsapi: Error: when parsing API in service (newsapi): Error: failed to fetch news data: Error: bad request in fetchRawJson: 401 
+12:08:12.484 [main] INFO  ru.spbstu.api.AbstractApiClient - [START] coingecko params={vs_currencies=usd,eur,rub, include_24hr_vol=false, ids=bitcoin,ethereum, include_market_cap=false, include_24hr_change=true}
+12:08:12.806 [main] INFO  ru.spbstu.api.AbstractApiClient - [END] coingecko params={vs_currencies=usd,eur,rub, include_24hr_vol=false, ids=bitcoin,ethereum, include_market_cap=false, include_24hr_change=true} OK
+12:08:12.847 [main] INFO  ru.spbstu.cli.CliApplication - Saved 2 records to new_data.json
+12:09:34.692 [main] INFO  ru.spbstu.api.AbstractApiClient - [START] frankfurter params={from=USD}
+12:09:35.714 [main] INFO  ru.spbstu.api.AbstractApiClient - [END] frankfurter params={from=USD} OK
+12:09:35.776 [main] INFO  ru.spbstu.api.AbstractApiClient - [START] newsapi params={country=us, pageSize=5, page=1, category=technology, apiKey=ТВОЙ_КЛЮЧ}
+12:09:36.118 [main] ERROR ru.spbstu.api.AbstractApiClient - [END] newsapi params={country=us, pageSize=5, page=1, category=technology, apiKey=ТВОЙ_КЛЮЧ} ERROR: 401 
+12:09:36.118 [main] ERROR r.s.service.DataAggregatorService - Error: when parsing API in service (newsapi): Error: failed to fetch news data: Error: bad request in fetchRawJson: 401 
+12:09:36.118 [main] ERROR r.s.service.DataAggregatorService - Error: when fetching data from newsapi: Error: when parsing API in service (newsapi): Error: failed to fetch news data: Error: bad request in fetchRawJson: 401 
+12:09:36.119 [main] INFO  ru.spbstu.api.AbstractApiClient - [START] coingecko params={vs_currencies=usd,eur,rub, include_24hr_vol=false, ids=bitcoin,ethereum, include_market_cap=false, include_24hr_change=true}
+12:09:36.516 [main] INFO  ru.spbstu.api.AbstractApiClient - [END] coingecko params={vs_currencies=usd,eur,rub, include_24hr_vol=false, ids=bitcoin,ethereum, include_market_cap=false, include_24hr_change=true} OK
+12:09:36.551 [main] INFO  ru.spbstu.cli.CliApplication - Saved 2 records to new_data.json
+12:12:54.688 [main] INFO  ru.spbstu.api.AbstractApiClient - [START] frankfurter params={from=USD}
+12:13:18.459 [main] INFO  ru.spbstu.api.AbstractApiClient - [START] frankfurter params={from=USD}
+12:13:20.359 [main] INFO  ru.spbstu.api.AbstractApiClient - [END] frankfurter params={from=USD} OK
+12:13:20.429 [main] INFO  ru.spbstu.api.AbstractApiClient - [START] newsapi params={country=us, pageSize=5, page=1, category=technology, apiKey=2012365a098b4d6397c50d45045dabf7}
+12:13:21.153 [main] INFO  ru.spbstu.api.AbstractApiClient - [END] newsapi params={country=us, pageSize=5, page=1, category=technology, apiKey=2012365a098b4d6397c50d45045dabf7} OK
+12:13:21.164 [main] INFO  ru.spbstu.api.AbstractApiClient - [START] coingecko params={vs_currencies=usd,eur,rub, include_24hr_vol=false, ids=bitcoin,ethereum, include_market_cap=false, include_24hr_change=true}
+12:13:21.816 [main] INFO  ru.spbstu.api.AbstractApiClient - [END] coingecko params={vs_currencies=usd,eur,rub, include_24hr_vol=false, ids=bitcoin,ethereum, include_market_cap=false, include_24hr_change=true} OK
+12:13:21.857 [main] INFO  ru.spbstu.cli.CliApplication - Saved 3 records to new_data.json
+12:31:04.497 [main] INFO  ru.spbstu.api.AbstractApiClient - [START] frankfurter params={from=USD}
+12:31:19.886 [main] INFO  ru.spbstu.api.AbstractApiClient - [START] frankfurter params={from=USD}
+12:31:20.921 [main] INFO  ru.spbstu.api.AbstractApiClient - [END] frankfurter params={from=USD} OK
+12:31:20.971 [main] INFO  ru.spbstu.api.AbstractApiClient - [START] newsapi params={country=us, pageSize=5, page=1, category=technology, apiKey=2012365a098b4d6397c50d45045dabf7}
+12:31:21.485 [main] INFO  ru.spbstu.api.AbstractApiClient - [END] newsapi params={country=us, pageSize=5, page=1, category=technology, apiKey=2012365a098b4d6397c50d45045dabf7} OK
+12:31:21.501 [main] INFO  ru.spbstu.api.AbstractApiClient - [START] coingecko params={vs_currencies=usd,eur,rub, include_24hr_vol=false, ids=bitcoin,ethereum, include_market_cap=false, include_24hr_change=true}
+12:31:22.010 [main] INFO  ru.spbstu.api.AbstractApiClient - [END] coingecko params={vs_currencies=usd,eur,rub, include_24hr_vol=false, ids=bitcoin,ethereum, include_market_cap=false, include_24hr_change=true} OK
+12:31:22.034 [main] INFO  ru.spbstu.cli.CliApplication - Saved 3 records to new_data.json
+12:49:05.687 [main] WARN  ru.spbstu.config.AppFactory - Config file 'config.properties' not found. Using default value for 'newsapi.key'
+12:49:05.893 [main] INFO  ru.spbstu.api.AbstractApiClient - [START] frankfurter params={from=USD}
+12:49:06.980 [main] INFO  ru.spbstu.api.AbstractApiClient - [END] frankfurter params={from=USD} OK
+12:49:07.048 [main] INFO  ru.spbstu.api.AbstractApiClient - [START] newsapi params={country=us, pageSize=5, page=1, category=technology, apiKey=DEMO_KEY}
+12:49:07.557 [main] ERROR r.s.service.DataAggregatorService - Error: when parsing API in service (newsapi): Error: failed to fetch news data: Error: bad request in fetchRawJson: 401 
+12:49:07.558 [main] ERROR r.s.service.DataAggregatorService - Error: when fetching data from newsapi: Error: when parsing API in service (newsapi): Error: failed to fetch news data: Error: bad request in fetchRawJson: 401 
+12:49:07.559 [main] INFO  ru.spbstu.api.AbstractApiClient - [START] coingecko params={vs_currencies=usd,eur,rub, include_24hr_vol=false, ids=bitcoin,ethereum, include_market_cap=false, include_24hr_change=true}
+12:49:08.060 [main] INFO  ru.spbstu.api.AbstractApiClient - [END] coingecko params={vs_currencies=usd,eur,rub, include_24hr_vol=false, ids=bitcoin,ethereum, include_market_cap=false, include_24hr_change=true} OK
+12:49:08.087 [main] INFO  ru.spbstu.cli.CliApplication - Saved 2 records to new_data.json
+12:51:21.365 [main] INFO  ru.spbstu.api.AbstractApiClient - [START] frankfurter params={from=USD}
+12:51:22.124 [main] INFO  ru.spbstu.api.AbstractApiClient - [END] frankfurter params={from=USD} OK
+12:51:22.178 [main] INFO  ru.spbstu.api.AbstractApiClient - [START] newsapi params={country=us, pageSize=5, page=1, category=technology, apiKey=2012365a098b4d6397c50d45045dabf7}
+12:51:22.565 [main] INFO  ru.spbstu.api.AbstractApiClient - [END] newsapi params={country=us, pageSize=5, page=1, category=technology, apiKey=2012365a098b4d6397c50d45045dabf7} OK
+12:51:22.575 [main] INFO  ru.spbstu.api.AbstractApiClient - [START] coingecko params={vs_currencies=usd,eur,rub, include_24hr_vol=false, ids=bitcoin,ethereum, include_market_cap=false, include_24hr_change=true}
+12:51:23.100 [main] INFO  ru.spbstu.api.AbstractApiClient - [END] coingecko params={vs_currencies=usd,eur,rub, include_24hr_vol=false, ids=bitcoin,ethereum, include_market_cap=false, include_24hr_change=true} OK
+12:51:23.140 [main] INFO  ru.spbstu.cli.CliApplication - Saved 3 records to new_data.json
+13:05:42.474 [main] INFO  ru.spbstu.api.AbstractApiClient - [START] frankfurter params={from=USD}
+13:05:43.514 [main] INFO  ru.spbstu.api.AbstractApiClient - [END] frankfurter params={from=USD} OK
+13:05:43.570 [main] INFO  ru.spbstu.api.AbstractApiClient - [START] newsapi params={country=us, pageSize=5, page=1, category=technology, apiKey=2012365a098b4d6397c50d45045dabf7}
+13:05:44.094 [main] INFO  ru.spbstu.api.AbstractApiClient - [END] newsapi params={country=us, pageSize=5, page=1, category=technology, apiKey=2012365a098b4d6397c50d45045dabf7} OK
+13:05:44.108 [main] INFO  ru.spbstu.api.AbstractApiClient - [START] coingecko params={vs_currencies=usd,eur,rub, include_24hr_vol=false, ids=bitcoin,ethereum, include_market_cap=false, include_24hr_change=true}
+13:05:44.634 [main] INFO  ru.spbstu.api.AbstractApiClient - [END] coingecko params={vs_currencies=usd,eur,rub, include_24hr_vol=false, ids=bitcoin,ethereum, include_market_cap=false, include_24hr_change=true} OK
+13:05:44.678 [main] INFO  ru.spbstu.cli.CliApplication - Saved 3 records to new_data.json
+19:06:12.699 [main] INFO  ru.spbstu.api.AbstractApiClient - [START] frankfurter params={from=USD}
+19:06:13.436 [main] INFO  ru.spbstu.api.AbstractApiClient - [END] frankfurter params={from=USD} OK
+19:06:13.479 [main] INFO  ru.spbstu.api.AbstractApiClient - [START] newsapi params={country=us, pageSize=5, page=1, category=technology, apiKey=2012365a098b4d6397c50d45045dabf7}
+19:06:14.122 [main] INFO  ru.spbstu.api.AbstractApiClient - [END] newsapi params={country=us, pageSize=5, page=1, category=technology, apiKey=2012365a098b4d6397c50d45045dabf7} OK
+19:06:14.130 [main] INFO  ru.spbstu.api.AbstractApiClient - [START] coingecko params={vs_currencies=usd,eur,rub, include_24hr_vol=false, ids=bitcoin,ethereum, include_market_cap=false, include_24hr_change=true}
+19:06:14.394 [main] INFO  ru.spbstu.api.AbstractApiClient - [END] coingecko params={vs_currencies=usd,eur,rub, include_24hr_vol=false, ids=bitcoin,ethereum, include_market_cap=false, include_24hr_change=true} OK
+19:06:14.421 [main] INFO  ru.spbstu.cli.CliApplication - Saved 3 records to data.json
