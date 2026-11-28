@@ -49,3 +49,4 @@ bin/
 
 # Secrets
 config.properties
+application.yml
