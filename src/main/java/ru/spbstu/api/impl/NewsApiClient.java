@@ -3,6 +3,8 @@ package ru.spbstu.api.impl;
 import java.io.IOException;
 import java.util.HashMap;
 import java.util.Map;
+import org.springframework.beans.factory.annotation.Value;
+import org.springframework.stereotype.Component;
 import ru.spbstu.api.AbstractApiClient;
 import ru.spbstu.model.AggregatedData;
 import ru.spbstu.model.dto.news.NewsApiResponse;
@@ -10,13 +12,15 @@ import ru.spbstu.service.IdGenerator;
 import ru.spbstu.service.TimestampProvider;
 
 /** Реализация API клиента для получения новостей. */
+@Component
 public class NewsApiClient extends AbstractApiClient {
 
     private static final String BASE_URL = "https://newsapi.org/v2/top-headlines";
 
     private final String apiKey;
 
-    public NewsApiClient(IdGenerator idGenerator, TimestampProvider timestampProvider, String apiKey) {
+    public NewsApiClient(IdGenerator idGenerator, TimestampProvider timestampProvider,
+                         @Value("${app.api-key}") String apiKey) {
         super(idGenerator, timestampProvider);
         this.apiKey = apiKey;
     }
@@ -29,18 +33,14 @@ public class NewsApiClient extends AbstractApiClient {
     @Override
     public AggregatedData fetchData(Map<String, String> params) throws IOException {
         Map<String, String> allParams = mergeParams(params);
-
         allParams.put("apiKey", apiKey);
 
-        try {
-            String url = buildUrl(BASE_URL, allParams);
-            String rawJson = fetchRawJson(url, allParams);
+        String url = buildUrl(BASE_URL, allParams);
 
-            NewsApiResponse response = OBJECT_MAPPER.readValue(rawJson, NewsApiResponse.class);
-            return createAggregatedData(response);
-        } catch (IOException e) {
-            throw new IOException("Error: failed to fetch news data: " + e.getMessage(), e);
-        }
+        String rawJson = fetchRawJson(url, allParams);
+
+        NewsApiResponse response = OBJECT_MAPPER.readValue(rawJson, NewsApiResponse.class);
+        return createAggregatedData(response);
     }
 
     @Override

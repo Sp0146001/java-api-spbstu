@@ -4,6 +4,7 @@ import com.fasterxml.jackson.core.type.TypeReference;
 import java.io.IOException;
 import java.util.HashMap;
 import java.util.Map;
+import org.springframework.stereotype.Component;
 import ru.spbstu.api.AbstractApiClient;
 import ru.spbstu.model.AggregatedData;
 import ru.spbstu.model.dto.crypto.CryptoPrice;
@@ -11,6 +12,7 @@ import ru.spbstu.service.IdGenerator;
 import ru.spbstu.service.TimestampProvider;
 
 /** Реализация API клиента для получения сведений о криптовалюте. */
+@Component
 public class CoinGeckoClient extends AbstractApiClient {
 
     private static final String BASE_URL = "https://api.coingecko.com/api/v3/simple/price";
@@ -26,18 +28,14 @@ public class CoinGeckoClient extends AbstractApiClient {
 
     @Override
     public AggregatedData fetchData(Map<String, String> params) throws IOException {
-        try {
-            Map<String, String> merged = mergeParams(params);
-            String url = buildUrl(BASE_URL, merged);
-            String rawJson = fetchRawJson(url, merged);
+        Map<String, String> merged = mergeParams(params);
+        String url = buildUrl(BASE_URL, merged);
 
-            Map<String, CryptoPrice> response =
-                    OBJECT_MAPPER.readValue(rawJson, new TypeReference<>() {});
+        String rawJson = fetchRawJson(url, merged);
 
-            return createAggregatedData(response);
-        } catch (IOException e) {
-            throw new IOException("Error: when fetching data:" + e.getMessage(), e);
-        }
+        Map<String, CryptoPrice> response = OBJECT_MAPPER.readValue(rawJson, new TypeReference<>() {});
+
+        return createAggregatedData(response);
     }
 
     @Override
