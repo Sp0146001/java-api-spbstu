@@ -40,29 +40,45 @@ public abstract class AbstractApiClient implements ApiClient {
     }
 
     protected String fetchRawJson(String url, Map<String, String> params) throws IOException {
-        log.info("[START] {} params={}", getApiName(), params);
+        String paramsString = formatParams(params);
+        log.info("[START] {} {}", getApiName(), paramsString);
 
         Request request = new Request.Builder().url(url).get().build();
         try (Response response = httpClient.newCall(request).execute()) {
             if (!response.isSuccessful()) {
                 String errorMsg = response.code() == 429 ? "429 Too Many Requests" : response.code() + " " + response.message();
+                log.error("[END] {} {} ERROR: {}", getApiName(), paramsString, errorMsg);
                 throw new IOException("Error: bad request in fetchRawJson: " + errorMsg);
             }
 
-            String responseBody = Objects.requireNonNull(response.body()).string();
-            if (responseBody.isEmpty()) {
-                log.error("[END] {} params={} ERROR: empty body", getApiName(), params);
+            String responseBody = response.body().string();
+            if (responseBody == null || responseBody.isEmpty()) {
+                log.error("[END] {} {} ERROR: empty body", getApiName(), paramsString);
                 throw new IOException("Error: empty response body in fetchRawJson");
             }
 
-            log.info("[END] {} params={} OK", getApiName(), params);
+            log.info("[END] {} {} OK", getApiName(), paramsString);
             return responseBody;
         } catch (IOException e) {
             if (!e.getMessage().contains("Error: bad request")) {
-                log.error("[END] {} params={} ERROR: {}", getApiName(), params, e.getMessage());
+                log.error("[END] {} {} ERROR: {}", getApiName(), paramsString, e.getMessage());
             }
             throw e;
         }
+    }
+
+    /** Форматирует Map в строку вида "key1=value1 key2=value2" */
+    private String formatParams(Map<String, String> params) {
+        if (params == null || params.isEmpty()) return "";
+        StringBuilder sb = new StringBuilder();
+        for (var entry : params.entrySet()) {
+            if (entry.getKey().equals("apiKey")) {
+                sb.append(entry.getKey()).append("=*** ");
+            } else {
+                sb.append(entry.getKey()).append("=").append(entry.getValue()).append(" ");
+            }
+        }
+        return sb.toString().trim();
     }
 
     protected String buildUrl(String baseUrl, Map<String, String> params) {
