@@ -30,6 +30,9 @@ public class PollingScheduler {
     private final List<Future<?>> activeFutures = new ArrayList<>();
     private final AtomicBoolean isRunning = new AtomicBoolean(false);
 
+    // Храним текущие активные API для эндпоинта /status
+    private final List<String> activeApis = new ArrayList<>();
+
     public PollingScheduler(DataAggregatorService aggregatorService,
                             ParallelDataWriter parallelDataWriter,
                             PollingProperties properties) {
@@ -38,10 +41,6 @@ public class PollingScheduler {
         this.properties = properties;
     }
 
-    /**
-     * Запуск опроса.
-     * @param customTasks (опционально) список задач, если передан через REST, заменяет YAML.
-     */
     public synchronized void start(List<ApiRequestConfig> customTasks) {
         if (isRunning.get()) {
             throw new IllegalStateException("Polling is already running");
@@ -49,7 +48,6 @@ public class PollingScheduler {
 
         List<ApiRequestConfig> tasksToRun = customTasks;
         if (tasksToRun == null || tasksToRun.isEmpty()) {
-            // Берем из YAML, если из REST ничего не пришло
             tasksToRun = new ArrayList<>();
             for (var task : properties.getTasks()) {
                 tasksToRun.add(new ApiRequestConfig(task.getApi(), task.getParams()));
@@ -57,20 +55,19 @@ public class PollingScheduler {
         }
 
         isRunning.set(true);
+        activeApis.clear(); // Очищаем перед новым запуском
         executor = new ScheduledThreadPoolExecutor(properties.getN());
+
         log.info("Starting polling. Threads: {}, Interval: {}s, Tasks: {}", properties.getN(), properties.getT(), tasksToRun.size());
 
         for (ApiRequestConfig config : tasksToRun) {
+            activeApis.add(config.apiName()); // Запоминаем активный API
             Runnable task = createPollingTask(config);
-            // scheduleWithFixedDelay гарантирует, что t секунд пройдут ПОСЛЕ окончания предыдущего запроса
             Future<?> future = executor.scheduleWithFixedDelay(task, 0, properties.getT(), TimeUnit.SECONDS);
             activeFutures.add(future);
         }
     }
 
-    /**
-     * Создание задачи (Runnable) для конкретного API.
-     */
     private Runnable createPollingTask(ApiRequestConfig config) {
         return () -> {
             try {
@@ -82,7 +79,6 @@ public class PollingScheduler {
         };
     }
 
-    /** Остановка опроса. */
     public synchronized void stop() {
         if (!isRunning.get()) {
             return;
@@ -104,6 +100,7 @@ public class PollingScheduler {
             Thread.currentThread().interrupt();
         }
         isRunning.set(false);
+        activeApis.clear(); // Очищаем при остановке
         log.info("Polling stopped.");
     }
 
@@ -111,9 +108,12 @@ public class PollingScheduler {
         return isRunning.get();
     }
 
+    public List<String> getActiveApis() {
+        return activeApis;
+    }
+
     @PreDestroy
     public void onDestroy() {
         stop();
-        log.info("Scheduler destroyed.");
     }
 }
