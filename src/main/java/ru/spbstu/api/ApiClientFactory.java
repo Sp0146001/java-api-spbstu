@@ -4,29 +4,19 @@ import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
-import ru.spbstu.api.impl.CoinGeckoClient;
-import ru.spbstu.api.impl.FrankfurterClient;
-import ru.spbstu.api.impl.NewsApiClient;
-import ru.spbstu.service.IdGenerator;
-import ru.spbstu.service.TimestampProvider;
+import org.springframework.stereotype.Component;
 
 /** Фабрика для получения одной из реализаций ApiClient. */
+@Component // Spring-бин
 public class ApiClientFactory {
 
     private final Map<String, ApiClient> clients = new HashMap<>();
 
-    /**
-     * Основной конструктор.
-     *
-     * @param idGenerator генератор уникального id
-     * @param timestampProvider поставщик текущего времени
-     * @param newsApiKey API-ключ для сервиса новостей (читается из конфигурации)
-     */
-    public ApiClientFactory(IdGenerator idGenerator, TimestampProvider timestampProvider, String newsApiKey) {
-        registerClient(new FrankfurterClient(idGenerator, timestampProvider));
-        registerClient(new CoinGeckoClient(idGenerator, timestampProvider));
-
-        registerClient(new NewsApiClient(idGenerator, timestampProvider, newsApiKey));
+    // Spring сам найдет все бины, реализующие ApiClient, и передаст их списком
+    public ApiClientFactory(List<ApiClient> apiClients) {
+        for (ApiClient client : apiClients) {
+            registerClient(client);
+        }
     }
 
     public void registerClient(ApiClient client) {

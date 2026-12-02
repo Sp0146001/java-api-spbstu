@@ -51,8 +51,9 @@ public abstract class AbstractApiClient implements ApiClient {
                 throw new IOException("Error: bad request in fetchRawJson: " + errorMsg);
             }
 
+            assert response.body() != null;
             String responseBody = response.body().string();
-            if (responseBody == null || responseBody.isEmpty()) {
+            if (responseBody.isEmpty()) {
                 log.error("[END] {} {} ERROR: empty body", getApiName(), paramsString);
                 throw new IOException("Error: empty response body in fetchRawJson");
             }
