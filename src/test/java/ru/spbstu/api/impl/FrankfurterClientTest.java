@@ -17,7 +17,7 @@ class FrankfurterClientTest {
         IdGenerator idGenMock = Mockito.mock(IdGenerator.class);
         Mockito.when(idGenMock.generate()).thenReturn("test-id");
         TimestampProvider timeProvMock = Mockito.mock(TimestampProvider.class);
-        Mockito.when(timeProvMock.getCurrent()).thenReturn("2026-04-28T15:38:00Z");
+        Mockito.when(timeProvMock.getCurrent()).thenReturn("2026-12-04T02:33:00Z");
 
         String fakeResponse = """
       {
