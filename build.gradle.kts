@@ -31,6 +31,8 @@ dependencies {
     testImplementation("org.springframework.boot:spring-boot-starter-test")
     testImplementation("org.mockito:mockito-core:5.12.0")
     testImplementation("org.awaitility:awaitility:4.2.1")
+
+    testRuntimeOnly("org.junit.platform:junit-platform-launcher")
 }
 
 tasks.withType<Test> {
@@ -42,20 +44,40 @@ jacoco {
     toolVersion = "0.8.12"
 }
 
+// Исключения из проверки покрытия (модели, конфиги, главный класс)
+val jacocoExclude = listOf(
+    "ru/spbstu/RestAggregatorApplication.class",
+    "ru/spbstu/config/**",
+    "ru/spbstu/model/dto/**",
+    "ru/spbstu/model/AggregatedData.class",
+    "ru/spbstu/model/ApiRequestConfig.class"
+)
+
+tasks.jacocoTestReport {
+    dependsOn(tasks.test)
+    classDirectories.setFrom(
+        files(classDirectories.files.map {
+            fileTree(it) { exclude(jacocoExclude) }
+        })
+    )
+    reports {
+        xml.required.set(true)
+        html.required.set(true)
+    }
+}
+
 tasks.jacocoTestCoverageVerification {
+    dependsOn(tasks.test)
+    classDirectories.setFrom(
+        files(classDirectories.files.map {
+            fileTree(it) { exclude(jacocoExclude) }
+        })
+    )
     violationRules {
         rule {
             limit {
                 minimum = "0.70".toBigDecimal()
             }
         }
-    }
-}
-
-tasks.jacocoTestReport {
-    dependsOn(tasks.test)
-    reports {
-        xml.required.set(true)
-        html.required.set(true)
     }
 }
