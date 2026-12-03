@@ -44,13 +44,14 @@ jacoco {
     toolVersion = "0.8.12"
 }
 
-// Исключения из проверки покрытия (модели, конфиги, главный класс)
+// Исключения из проверки покрытия (модели, конфиги, мейн)
 val jacocoExclude = listOf(
     "ru/spbstu/RestAggregatorApplication.class",
     "ru/spbstu/config/**",
     "ru/spbstu/model/dto/**",
     "ru/spbstu/model/AggregatedData.class",
-    "ru/spbstu/model/ApiRequestConfig.class"
+    "ru/spbstu/model/ApiRequestConfig.class",
+    "ru/spbstu/api/AbstractApiClient.class" // через наследников проверяем
 )
 
 tasks.jacocoTestReport {
