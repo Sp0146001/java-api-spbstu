@@ -1,5 +1,6 @@
 package ru.spbstu.controller;
 
+import static org.junit.jupiter.api.Assertions.fail;
 import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.Mockito.doThrow;
 import static org.mockito.Mockito.when;
@@ -30,45 +31,55 @@ class PollingControllerTest {
     @MockBean
     private PollingProperties properties;
 
-    PollingControllerTest(PollingScheduler scheduler, PollingProperties properties) {
-        this.scheduler = scheduler;
-        this.properties = properties;
+    @Test
+    void start_ShouldReturnOk() {
+        try {
+            mockMvc.perform(post("/polling/start"))
+                    .andExpect(status().isOk())
+                    .andExpect(content().string("Polling started successfully"));
+        } catch (Exception e) {
+            fail("Test failed due to exception: " + e.getMessage());
+        }
     }
 
     @Test
-    void start_ShouldReturnOk() throws Exception {
-        mockMvc.perform(post("/polling/start"))
-                .andExpect(status().isOk())
-                .andExpect(content().string("Polling started successfully"));
-    }
-
-    @Test
-    void start_ShouldReturnConflict_WhenAlreadyRunning() throws Exception {
+    void start_ShouldReturnConflict_WhenAlreadyRunning() {
         doThrow(new IllegalStateException("Polling is already running")).when(scheduler).start(any());
-
-        mockMvc.perform(post("/polling/start"))
-                .andExpect(status().isConflict());
+        try {
+            mockMvc.perform(post("/polling/start"))
+                    .andExpect(status().isConflict());
+        } catch (Exception e) {
+            fail("Test failed due to exception: " + e.getMessage());
+        }
     }
 
     @Test
-    void stop_ShouldReturnOk() throws Exception {
-        mockMvc.perform(post("/polling/stop"))
-                .andExpect(status().isOk())
-                .andExpect(content().string("Polling stopped"));
+    void stop_ShouldReturnOk() {
+        try {
+            mockMvc.perform(post("/polling/stop"))
+                    .andExpect(status().isOk())
+                    .andExpect(content().string("Polling stopped"));
+        } catch (Exception e) {
+            fail("Test failed due to exception: " + e.getMessage());
+        }
     }
 
     @Test
-    void status_ShouldReturnStatusJson() throws Exception {
+    void status_ShouldReturnStatusJson() {
         when(properties.getN()).thenReturn(2);
         when(properties.getT()).thenReturn(10);
         when(scheduler.isRunning()).thenReturn(true);
         when(scheduler.getActiveApis()).thenReturn(List.of("coingecko", "frankfurter"));
 
-        mockMvc.perform(get("/polling/status"))
-                .andExpect(status().isOk())
-                .andExpect(jsonPath("$.running").value(true))
-                .andExpect(jsonPath("$.n").value(2))
-                .andExpect(jsonPath("$.t").value(10))
-                .andExpect(jsonPath("$.activeApis[0]").value("coingecko"));
+        try {
+            mockMvc.perform(get("/polling/status"))
+                    .andExpect(status().isOk())
+                    .andExpect(jsonPath("$.running").value(true))
+                    .andExpect(jsonPath("$.n").value(2))
+                    .andExpect(jsonPath("$.t").value(10))
+                    .andExpect(jsonPath("$.activeApis[0]").value("coingecko"));
+        } catch (Exception e) {
+            fail("Test failed due to exception: " + e.getMessage());
+        }
     }
 }
