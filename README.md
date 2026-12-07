@@ -61,6 +61,17 @@ curl -X POST http://localhost:8080/polling/start \
   ]
 }'
 ```
+**Тесты и базовые команды**
+```
+curl http://localhost:8080/polling/status
+
+curl -X POST http://localhost:8080/polling/start
+curl -X POST http://localhost:8080/polling/stop
+
+curl http://localhost:8080/data
+
+curl "http://localhost:8080/data?source=coingecko"
+```
 Тести запуска:
 1)
 ```
