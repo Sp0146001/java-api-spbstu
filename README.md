@@ -60,7 +60,10 @@ curl -X POST http://localhost:8080/polling/start \
     }
   ]
 }'
-
+```
+Тести запуска:
+1)
+```
 curl -X POST http://localhost:8080/polling/start \
 -H "Content-Type: application/json" \
 -d '{
@@ -92,3 +95,55 @@ curl -X POST http://localhost:8080/polling/start \
     }
   ]
 }'
+```
+2)
+```
+curl -X POST http://localhost:8080/polling/start \
+-H "Content-Type: application/json" \
+-d '{"n": 5, "t": 3}'
+```
+3)
+```
+curl -X POST http://localhost:8080/polling/start \
+-H "Content-Type: application/json" \
+-d '{"n": 1, "configs": []}'
+```
+4)
+```
+curl -X POST http://localhost:8080/polling/start \
+-H "Content-Type: application/json" \
+-d '{"configs": [{"api": "CoinGecko", "params": {"ids": "bitcoin"}}]}'
+```
+5)
+```
+curl -X POST http://localhost:8080/polling/start \
+-H "Content-Type: application/json" \
+-d '{"n": 0, "t": -5}'
+```
+6)
+```
+curl -X POST http://localhost:8080/polling/start \
+-H "Content-Type: application/json" \
+-d '{"n": 2, "t": 1, "configs": [
+  {"api": "coingecko", "params": {"ids": "bitcoin", "vs_currencies": "usd"}},
+  {"api": "frankfurter", "params": {"from": "USD"}}
+]}'
+```
+7)
+```
+curl -X POST http://localhost:8080/polling/start \
+-H "Content-Type: application/json" \
+-d '{"configs": [{"api": "coingecko", "params": {}}]}'
+```
+8)
+```
+curl -X POST http://localhost:8080/polling/start \
+-H "Content-Type: application/json" \
+-d '{"n": 10, "configs": [{"api": "frankfurter", "params": {"from": "EUR"}}]}'
+```
+9)
+```
+curl -X POST http://localhost:8080/polling/start \
+-H "Content-Type: application/json" \
+-d '{"n": 2, "configs": [}'
+```
