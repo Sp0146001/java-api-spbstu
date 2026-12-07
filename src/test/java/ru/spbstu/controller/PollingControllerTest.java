@@ -82,4 +82,5 @@ class PollingControllerTest {
             fail("Test failed due to exception: " + e.getMessage());
         }
     }
+
 }

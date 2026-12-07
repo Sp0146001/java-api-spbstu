@@ -79,7 +79,7 @@ curl -X POST http://localhost:8080/polling/start \
 -H "Content-Type: application/json" \
 -d '{
   "n": 2,
-  "t": 10,
+  "t": 0,
   "configs": [
     {
       "api": "coingecko",
