@@ -44,7 +44,7 @@ class PollingControllerTest {
 
     @Test
     void start_ShouldReturnConflict_WhenAlreadyRunning() {
-        doThrow(new IllegalStateException("Polling is already running")).when(scheduler).start(any());
+        doThrow(new IllegalStateException("Polling is already running")).when(scheduler).start(any(), any(), any());
         try {
             mockMvc.perform(post("/polling/start"))
                     .andExpect(status().isConflict());
@@ -66,9 +66,9 @@ class PollingControllerTest {
 
     @Test
     void status_ShouldReturnStatusJson() {
-        when(properties.getN()).thenReturn(2);
-        when(properties.getT()).thenReturn(10);
         when(scheduler.isRunning()).thenReturn(true);
+        when(scheduler.getCurrentN()).thenReturn(2);
+        when(scheduler.getCurrentT()).thenReturn(10);
         when(scheduler.getActiveApis()).thenReturn(List.of("coingecko", "frankfurter"));
 
         try {

@@ -45,3 +45,50 @@
                                         │
                                         ▼ (BlockingQueue)
                                   [ParallelDataWriter] ──(запись)──► [Файл: data.json / data.csv]
+
+
+curl -X POST http://localhost:8080/polling/start \
+-H "Content-Type: application/json" \
+-d '{
+  "configs": [
+    {
+      "api": "coingecko",
+      "params": {
+        "ids": "dogecoin,ripple",
+        "vs_currencies": "usd"
+      }
+    }
+  ]
+}'
+
+curl -X POST http://localhost:8080/polling/start \
+-H "Content-Type: application/json" \
+-d '{
+  "n": 2,
+  "t": 10,
+  "configs": [
+    {
+      "api": "coingecko",
+      "params": {
+        "ids": "dogecoin,ripple",
+        "vs_currencies": "usd,rub"
+      }
+    },
+    {
+      "api": "newsapi",
+      "params": {
+        "country": "us",
+        "category": "technology",
+        "q": "GTA"
+      }
+    },
+    {
+      "api": "newsapi",
+        "params": {
+            "country": "us",
+            "category": "technology",
+            "q": "GTA"
+        }
+    }
+  ]
+}'

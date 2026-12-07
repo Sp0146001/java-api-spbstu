@@ -1,18 +1,17 @@
 package ru.spbstu.api;
 
-import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 import org.springframework.stereotype.Component;
 
 /** Фабрика для получения одной из реализаций ApiClient. */
-@Component // Spring-бин
+@Component
 public class ApiClientFactory {
 
     private final Map<String, ApiClient> clients = new HashMap<>();
 
-    // Spring сам найдет все бины, реализующие ApiClient, и передаст их списком
+    // Spring найдет все бины, передаст их списком
     public ApiClientFactory(List<ApiClient> apiClients) {
         for (ApiClient client : apiClients) {
             registerClient(client);
@@ -27,11 +26,4 @@ public class ApiClientFactory {
         return clients.get(apiName);
     }
 
-    public List<String> getAvailableApis() {
-        return new ArrayList<>(clients.keySet());
-    }
-
-    public boolean hasApi(String apiName) {
-        return clients.containsKey(apiName);
-    }
 }

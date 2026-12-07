@@ -21,7 +21,7 @@ class FrankfurterClientTest {
 
         String fakeResponse = """
       {
-        "amount": 1.0, "base": "USD", "date": "2026-04-28",
+        "amount": 1.0, "base": "USD", "date": "2026-12-04",
         "rates": { "EUR": 0.92, "GBP": 0.79 }
       }
     """;

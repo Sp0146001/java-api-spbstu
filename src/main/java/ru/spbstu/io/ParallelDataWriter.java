@@ -16,7 +16,7 @@ import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Component;
 import ru.spbstu.model.AggregatedData;
 
-/** Parallel data handler for thread-safe writing. */
+/** Параллельная запись в файл с потокобезопасностью. */
 @Component
 public class ParallelDataWriter {
 

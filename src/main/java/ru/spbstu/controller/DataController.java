@@ -24,7 +24,7 @@ public class DataController {
     private final DataReader dataReader;
     private final String filePath;
 
-    // Spring внедрит DataReader (JSON или CSV) и путь к файлу из application.yml
+    // чтение настроек и пути к файлу из application.yml
     public DataController(DataReader dataReader, @Value("${app.polling.file-path}") String filePath) {
         this.dataReader = dataReader;
         this.filePath = filePath;
@@ -32,7 +32,7 @@ public class DataController {
 
     /**
      * Получить содержимое файла с результатами.
-     * @param source (опционально) фильтр по источнику (например, coingecko)
+     * @param source фильтр по источнику (например, coingecko)
      * @return список агрегированных данных
      */
     @GetMapping

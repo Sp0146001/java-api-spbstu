@@ -3,7 +3,7 @@ package ru.spbstu;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
-/** Главный класс запуска Spring Boot приложения. */
+/** мейн */
 @SpringBootApplication
 public class RestAggregatorApplication {
 

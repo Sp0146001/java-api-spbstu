@@ -44,21 +44,11 @@ jacoco {
     toolVersion = "0.8.12"
 }
 
-// Исключения из проверки покрытия (модели, конфиги, мейн)
-val jacocoExclude = listOf(
-    "ru/spbstu/RestAggregatorApplication.class",
-    "ru/spbstu/config/**",
-    "ru/spbstu/model/dto/**",
-    "ru/spbstu/model/AggregatedData.class",
-    "ru/spbstu/model/ApiRequestConfig.class",
-    "ru/spbstu/api/AbstractApiClient.class" // через наследников проверяем
-)
-
 tasks.jacocoTestReport {
     dependsOn(tasks.test)
     classDirectories.setFrom(
         files(classDirectories.files.map {
-            fileTree(it) { exclude(jacocoExclude) }
+            fileTree(it)
         })
     )
     reports {
@@ -71,7 +61,7 @@ tasks.jacocoTestCoverageVerification {
     dependsOn(tasks.test)
     classDirectories.setFrom(
         files(classDirectories.files.map {
-            fileTree(it) { exclude(jacocoExclude) }
+            fileTree(it)
         })
     )
     violationRules {

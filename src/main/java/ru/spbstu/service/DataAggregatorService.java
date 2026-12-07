@@ -12,7 +12,7 @@ import ru.spbstu.model.AggregatedData;
 import ru.spbstu.model.ApiRequestConfig;
 
 /** Главный обработчик запросов к API. */
-@Service // Аннотация для Spring
+@Service
 public class DataAggregatorService {
 
     private static final Logger log = LoggerFactory.getLogger(DataAggregatorService.class);
@@ -44,11 +44,4 @@ public class DataAggregatorService {
         return results;
     }
 
-    public List<String> getAvailableApis() {
-        return clientFactory.getAvailableApis();
-    }
-
-    public boolean hasApi(String apiName) {
-        return clientFactory.hasApi(apiName);
-    }
 }

@@ -4,8 +4,10 @@ import java.util.List;
 import java.util.Map;
 
 /** Тело запроса для /polling/start. */
-public record PollingStartRequest(List<Task> configs) {
-
-    /** Задача опроса конкретного API с набором параметров. */
+public record PollingStartRequest(
+        Integer n,
+        Integer t,
+        List<Task> configs
+) {
     public record Task(String api, Map<String, String> params) {}
 }

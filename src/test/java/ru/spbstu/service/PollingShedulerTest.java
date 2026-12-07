@@ -37,7 +37,7 @@ class PollingSchedulerTest {
     void startAndStop_ShouldChangeStatus() {
         assertFalse(scheduler.isRunning());
 
-        scheduler.start(null); // null означает взять задачи из properties
+        scheduler.start(null, null, null); // null означает взять задачи из properties
         assertTrue(scheduler.isRunning());
         assertTrue(scheduler.getActiveApis().contains("testApi"));
 
@@ -48,7 +48,7 @@ class PollingSchedulerTest {
 
     @Test
     void start_ShouldThrowException_WhenAlreadyRunning() {
-        scheduler.start(null);
-        assertThrows(IllegalStateException.class, () -> scheduler.start(null));
+        scheduler.start(null, null, null);
+        assertThrows(IllegalStateException.class, () -> scheduler.start(null, null, null));
     }
 }

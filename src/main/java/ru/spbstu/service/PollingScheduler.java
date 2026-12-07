@@ -16,7 +16,7 @@ import ru.spbstu.io.ParallelDataWriter;
 import ru.spbstu.model.AggregatedData;
 import ru.spbstu.model.ApiRequestConfig;
 
-/** Компонент-планировщик, управляющий потоками опроса API. */
+/** Планировщик, управляющий потоками опроса API. */
 @Service
 public class PollingScheduler {
 
@@ -30,8 +30,11 @@ public class PollingScheduler {
     private final List<Future<?>> activeFutures = new ArrayList<>();
     private final AtomicBoolean isRunning = new AtomicBoolean(false);
 
-    // Храним текущие активные API для эндпоинта /status
+    // Запись АПИшек для эндпоинта /status
     private final List<String> activeApis = new ArrayList<>();
+
+    private int currentN;
+    private int currentT;
 
     public PollingScheduler(DataAggregatorService aggregatorService,
                             ParallelDataWriter parallelDataWriter,
@@ -41,10 +44,16 @@ public class PollingScheduler {
         this.properties = properties;
     }
 
-    public synchronized void start(List<ApiRequestConfig> customTasks) {
+    public synchronized void start(Integer customN, Integer customT, List<ApiRequestConfig> customTasks) {
         if (isRunning.get()) {
             throw new IllegalStateException("Polling is already running");
         }
+
+        int threads = (customN != null && customN > 0) ? customN : properties.getN();
+        int interval = (customT != null && customT > 0) ? customT : properties.getT();
+
+        this.currentN = threads;
+        this.currentT = interval;
 
         List<ApiRequestConfig> tasksToRun = customTasks;
         if (tasksToRun == null || tasksToRun.isEmpty()) {
@@ -55,15 +64,15 @@ public class PollingScheduler {
         }
 
         isRunning.set(true);
-        activeApis.clear(); // Очищаем перед новым запуском
-        executor = new ScheduledThreadPoolExecutor(properties.getN());
+        activeApis.clear();
+        executor = new ScheduledThreadPoolExecutor(threads);
 
-        log.info("Starting polling. Threads: {}, Interval: {}s, Tasks: {}", properties.getN(), properties.getT(), tasksToRun.size());
+        log.info("Starting polling. Threads: {}, Interval: {}s, Tasks: {}", threads, interval, tasksToRun.size());
 
         for (ApiRequestConfig config : tasksToRun) {
-            activeApis.add(config.apiName()); // Запоминаем активный API
+            activeApis.add(config.apiName());
             Runnable task = createPollingTask(config);
-            Future<?> future = executor.scheduleWithFixedDelay(task, 0, properties.getT(), TimeUnit.SECONDS);
+            Future<?> future = executor.scheduleWithFixedDelay(task, 0, interval, TimeUnit.SECONDS);
             activeFutures.add(future);
         }
     }
@@ -100,7 +109,7 @@ public class PollingScheduler {
             Thread.currentThread().interrupt();
         }
         isRunning.set(false);
-        activeApis.clear(); // Очищаем при остановке
+        activeApis.clear();
         log.info("Polling stopped.");
     }
 
@@ -110,6 +119,14 @@ public class PollingScheduler {
 
     public List<String> getActiveApis() {
         return activeApis;
+    }
+
+    public int getCurrentN() {
+        return currentN;
+    }
+
+    public int getCurrentT() {
+        return currentT;
     }
 
     @PreDestroy
